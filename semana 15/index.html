@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Floral</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            🌺 Flor & Lana
+        </div>
+
+        <nav>
+            <a href="#productos">Productos</a>
+            <a href="#carrito">Carrito</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Bienvenido a Flor & Lana</h2>
+        <p>Amigurumis tejidos a mano con amor y colores suaves.</p>
+        <a class="btn" href="#productos">Ver amigurumis</a>
+    </section>
+
+    <section id="productos" class="productos">
+        <h2 class="seccion-titulo">Nuestros Amigurumis</h2>
+        <div class="grid-productos">
+
+    <!-- Producto 1 -->
+    <div class="card float">
+        <img src="https://i.pinimg.com/1200x/2c/80/1c/2c801c20ea1b08d8ee83ab6aa7a031bd.jpg" alt="Conejito pastel">
+        <h3>Conejito Pastel</h3>
+        <p>Tejido suave, ideal para abrazar.</p>
+        <button class="btn-agregar" onclick="agregarAlCarrito('Conejito pastel')">Agregar al carrito</button>
+    </div>
+
+    <!-- Producto 2 -->
+    <div class="card float">
+        <img src="https://i.pinimg.com/736x/18/29/cd/1829cd3f4c847e5a6ba1ca3017db673b.jpg" alt="Osito rosado">
+        <h3>Osito Blanco</h3>
+        <p>Dulce, tierno y perfecto para regalar.</p>
+        <button class="btn-agregar" onclick="agregarAlCarrito('Osito Rosado')">Agregar al carrito</button>
+    </div>
+
+    <!-- Producto 3 -->
+    <div class="card float">
+        <img src="https://i.pinimg.com/1200x/12/c3/39/12c339121818f696d8c2b58ff44b4cbc.jpg" alt="Gatito Lila">
+        <h3>Gatito Lila</h3>
+        <p>Hecho con lana esponjosa y colores suaves.</p>
+        <button class="btn-agregar" onclick="agregarAlCarrito('Gatito Lila')">Agregar al carrito</button>
+    </div>
+
+    <!-- Producto 4 -->
+    <div class="card float">
+        <img src="https://i.pinimg.com/736x/1a/28/c7/1a28c7daa8d0f219ffa5df2a88825381.jpg" alt="Perrito Tejido">
+        <h3>Perrito Caramelo</h3>
+        <p>Adorable amigo hecho a mano.</p>
+        <button class="btn-agregar" onclick="agregarAlCarrito('Perrito Caramelo')">Agregar al carrito</button>
+    </div>
+
+    <!-- Producto 5 -->
+    <div class="card float">
+        <img src="https://i.pinimg.com/1200x/05/a5/a0/05a5a023638be93fee950c941ea26218.jpg" alt="Panda amigurumi">
+        <h3>Panda Dulzura</h3>
+        <p>Un compañero suave y abrazable.</p>
+        <button class="btn-agregar" onclick="agregarAlCarrito('Panda Dulzura')">Agregar al carrito</button>
+    </div>
+
+    <!-- Producto 6 -->
+    <div class="card float">
+        <img src="https://i.pinimg.com/736x/76/a0/c3/76a0c395703dfa46a7b25767d03aab76.jpg" alt="Pulpo amigurumi">
+        <h3>Pulpo Pastel</h3>
+        <p>Muy tierno y perfecto para decorar tu espacio.</p>
+        <button class="btn-agregar" onclick="agregarAlCarrito('Pulpo Pastel')">Agregar al carrito</button>
+    </div>
+
+    <!-- Producto 7 -->
+    <div class="card float">
+        <img src="https://i.pinimg.com/1200x/99/77/8c/99778c21492fdc469b9fd7c2b3c7155f.jpg" alt="Foca amigurumi">
+        <h3>Foca Nieve</h3>
+        <p>Suavidad absoluta hecha de lana blanca.</p>
+        <button class="btn-agregar" onclick="agregarAlCarrito('Foca Nieve')">Agregar al carrito</button>
+    </div>
+
+    <!-- Producto 8 -->
+    <div class="card float">
+        <img src="https://i.pinimg.com/1200x/2f/38/59/2f385969dd3b903db588fc4c3bb2290e.jpg" alt="Dragoncito amigurumi">
+        <h3>Dragoncito Verde</h3>
+        <p>Una criatura mágica hecha con mucho cariño.</p>
+        <button class="btn-agregar" onclick="agregarAlCarrito('Dragoncito Verde')">Agregar al carrito</button>
+    </div>
+
+</div>
+
+
+    <section id="carrito" class="carrito">
+        <h2 class="seccion-titulo">🧺 Tu carrito</h2>
+        <ul id="lista-carrito"></ul>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <h2 class="seccion-titulo">Contáctanos</h2>
+        <form id="formulario">
+            <input type="text" placeholder="Tu nombre" required>
+            <input type="email" placeholder="Tu correo" required>
+            <textarea placeholder="Tu mensaje..." required></textarea>
+            <button class="btn" type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        © 2025 Flor & Lana | Amigurumis hechos a mano 🧸🌸
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
